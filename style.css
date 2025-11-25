@@ -1,0 +1,90 @@
+h1{
+	color: #FFC8DD;
+	font-size: 45px;
+  	font-family: "Cinzel", serif;
+  	text-align: center;
+  	background-color: #A2D2FF;
+	width: 1000px;
+	margin: 50px auto;
+	padding: 20px;
+
+}
+
+body{
+	background-color: #BDE0FE;
+	font-family: "Montserrat", sans-serif;
+	color: #ffffff;
+}
+
+h2{
+	color:#FFAFCC;
+	font-size: 25px;
+	font-family: "Roboto Condensed", sans-serif;
+	text-align: center;
+}
+
+a {
+	color: #CDB4DB;
+}
+
+h3{
+	color: #FFAFCC;
+	font-family: "Roboto Condensed", sans-serif;
+	text-align: center;
+	font-size: 28px;
+	text-decoration: underline;
+
+}
+
+h5{
+	color:#FFAFCC;
+	text-align: center;
+	font-size: 15px;
+
+}
+
+#image1 {
+	text-align: center;
+
+}
+
+.div1 {
+	background-color: #A2D2FF;
+	width: 600px;
+	margin: 50px auto;
+	padding: 20px;
+}
+
+#card {
+	display: flex;
+	width: 600px;
+	margin: 50px auto;
+	background-color: #A2D2FF;
+	padding: 20px;
+}
+
+.div4 {
+	background-color: #A2D2FF;
+	width: 600px;
+	margin: 50px auto;
+	padding: 20px;
+}
+
+.vh {
+	color: #FFAFCC;
+}
+
+.cb {
+	color: #FFAFCC;
+}
+
+#p1 {
+	background-color: #A2D2FF;
+	width: 600px;
+	margin: 50px auto;
+	padding: 20px;
+}
+
+#p2 {
+	margin: 20px;
+}
